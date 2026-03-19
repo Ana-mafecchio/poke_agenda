@@ -1,0 +1,10 @@
+C:\Users\ana.mafecchio\source\repos\poke_agenda\poke_agenda\bin\Debug\poke_agenda.exe.config
+C:\Users\ana.mafecchio\source\repos\poke_agenda\poke_agenda\bin\Debug\poke_agenda.exe
+C:\Users\ana.mafecchio\source\repos\poke_agenda\poke_agenda\bin\Debug\poke_agenda.pdb
+C:\Users\ana.mafecchio\source\repos\poke_agenda\poke_agenda\obj\Debug\poke_agenda.csproj.AssemblyReference.cache
+C:\Users\ana.mafecchio\source\repos\poke_agenda\poke_agenda\obj\Debug\poke_agenda.FmCadastroPokemon.resources
+C:\Users\ana.mafecchio\source\repos\poke_agenda\poke_agenda\obj\Debug\poke_agenda.Properties.Resources.resources
+C:\Users\ana.mafecchio\source\repos\poke_agenda\poke_agenda\obj\Debug\poke_agenda.csproj.GenerateResource.cache
+C:\Users\ana.mafecchio\source\repos\poke_agenda\poke_agenda\obj\Debug\poke_agenda.csproj.CoreCompileInputs.cache
+C:\Users\ana.mafecchio\source\repos\poke_agenda\poke_agenda\obj\Debug\poke_agenda.exe
+C:\Users\ana.mafecchio\source\repos\poke_agenda\poke_agenda\obj\Debug\poke_agenda.pdb
